@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="HTML and CSS Basics Portfolio Example by Binit Malla" />
+    <title>FullStack Portfolio — Binit Bahadur Malla</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Custom CSS (loads after Bootstrap so it takes priority) -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ── HEADER ── -->
+    <header class="text-center">
+        <h1>HTML, CSS and JavaScript Basics Portfolio BY Binit Bahadur Malla</h1>
+        <h3><b>Demonstrating my professional understanding of HTML, CSS and JavaScript</b></h3>
+        <h4>Sections Covered</h4>
+        <div id="theme-toggle-container" class="mt-3"></div>
+        <div id="live-clock" class="mt-2"></div>
+    </header>
+
+    <!-- ── NAVIGATION ── -->
+    <nav>
+        <ul class="d-flex flex-wrap justify-content-center list-unstyled mb-0 px-3">
+            <li><a href="#headers">Headers</a></li>
+            <li><a href="#images">Images</a></li>
+            <li><a href="#css">CSS Implementation</a></li>
+            <li><a href="#js">JS Implementation</a></li>
+            <li><a href="#tables">Tables</a></li>
+            <li><a href="#iframe">Iframe Example</a></li>
+            <li><a href="#media">Media</a></li>
+            <li><a href="#youtube">YouTube Embed</a></li>
+            <li><a href="#additional">Additional Tags</a></li>
+        </ul>
+    </nav>
+
+    <!-- ── MAIN CONTENT ── -->
+    <div class="container" style="max-width: 960px;">
+
+        <!-- Headers -->
+        <section id="headers">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h2 class="mb-0">Headers</h2>
+                <span class="badge bg-primary ms-2">HTML</span>
+            </div>
+            <p>
+                Headers (<code>h1</code> to <code>h6</code>) define the structure of
+                content. The largest heading (<code>h1</code>) is the main title, while
+                smaller ones organize subsections.
+            </p>
+            <article>
+                <h3>Subsection Example</h3>
+                <p>
+                    This is an <strong>important</strong> point. Some words may use
+                    <em>emphasis</em> for highlighting.
+                </p>
+            </article>
+        </section>
+
+        <!-- Images -->
+        <section id="images">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h2 class="mb-0">Images</h2>
+                <span class="badge bg-primary ms-2">HTML</span>
+            </div>
+            <p>
+                Images improve visual engagement. Always include the
+                <code>alt</code> attribute for accessibility.
+            </p>
+            <div class="row g-4 mt-1">
+                <div class="col-12 col-md-6">
+                    <img
+                        src="/assets/university of sunderland.png"
+                        alt="University of Sunderland Logo"
+                        class="img-fluid"
+                    />
+                    <p class="text-center mt-2" style="color: var(--text-muted); font-size: 0.85rem;">University of Sunderland</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <img
+                        src="/assets/ismt.jpg"
+                        alt="ISMT College Logo"
+                        class="img-fluid"
+                    />
+                    <p class="text-center mt-2" style="color: var(--text-muted); font-size: 0.85rem;">ISMT College, Butwal</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audio -->
+        <section id="media">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h3 class="mb-0">Audio Example in HTML</h3>
+                <span class="badge bg-secondary ms-2">Media</span>
+            </div>
+            <audio controls class="w-100">
+                <source src="https://samplelib.com/lib/preview/mp3/sample-3s.mp3" type="audio/mpeg" />
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <!-- CSS Implementation -->
+        <section id="css">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h2 class="mb-0" style="color: rgb(139, 65, 0)">CSS Implementation</h2>
+                <span class="badge bg-warning text-dark ms-2">Inline CSS</span>
+            </div>
+
+            <!-- Bootstrap alert used here as a natural fit -->
+            <div class="alert mb-3" role="alert"
+                style="background: var(--surface-2); border: 1px solid var(--border); color: var(--text); border-left: 4px solid var(--accent);">
+                <i class="fas fa-info-circle me-2" style="color: var(--accent);"></i>
+                CSS is used to style HTML elements — colors, layouts, fonts, and spacing. This portfolio uses
+                <strong>three CSS methods</strong>: external stylesheet, internal (style tag), and inline styles.
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="card h-100" style="background: var(--surface-2); border: 1px solid var(--border);">
+                        <div class="card-body">
+                            <h6 class="card-title" style="color: var(--accent);">External CSS</h6>
+                            <p class="card-text" style="color: var(--text-muted); font-size: 0.875rem;">Linked via <code>&lt;link&gt;</code> — best for site-wide styles. Used in <code>style.css</code>.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100" style="background: var(--surface-2); border: 1px solid var(--border);">
+                        <div class="card-body">
+                            <h6 class="card-title" style="color: var(--accent);">Internal CSS</h6>
+                            <p class="card-text" style="color: var(--text-muted); font-size: 0.875rem;">Written inside a <code>&lt;style&gt;</code> tag in the <code>&lt;head&gt;</code> — scoped to one page.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100" style="background: var(--surface-2); border: 1px solid var(--border);">
+                        <div class="card-body">
+                            <h6 class="card-title" style="color: var(--accent);">Inline CSS</h6>
+                            <p class="card-text" style="color: var(--text-muted); font-size: 0.875rem;">Applied directly via the <code>style</code> attribute — useful for one-off overrides.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video -->
+        <section id="video">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h3 class="mb-0">Video Sample</h3>
+                <span class="badge bg-secondary ms-2">Media</span>
+            </div>
+            <video class="w-100" controls style="max-width: 480px; display: block;">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <!-- JS Implementation -->
+        <section id="js">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h2 class="mb-0">JS Implementation</h2>
+                <span class="badge bg-warning text-dark ms-2">JavaScript</span>
+            </div>
+            <p>
+                JavaScript adds interactivity — showing or hiding elements, validating forms, or reacting to user actions.
+            </p>
+            <div class="d-flex align-items-center gap-3 flex-wrap">
+                <button id="example-btn" class="btn">
+                    <i class="fas fa-magic me-1"></i> Click Me for a Surprise!
+                </button>
+                <p id="js-message" class="mb-0" style="font-weight: 500; color: #f39c12; min-height: 1.8rem;"></p>
+            </div>
+            <p class="mt-3">This is an example of content reacting to JavaScript events.</p>
+        </section>
+
+        <!-- Tables -->
+        <section id="tables">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h2 class="mb-0">Tables</h2>
+                <span class="badge bg-primary ms-2">HTML</span>
+            </div>
+            <p>Tables organize data in rows and columns.</p>
+            <!-- Bootstrap table classes layered on top of custom table styles -->
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <caption>Skills and Experience</caption>
+                    <thead>
+                        <tr>
+                            <th>Skill</th>
+                            <th>Level</th>
+                            <th>Experience</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fab fa-html5 me-1" style="color:#e34c26;"></i> HTML</td>
+                            <td><span class="badge bg-success">Advanced</span></td>
+                            <td>2 Years</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fab fa-css3-alt me-1" style="color:#264de4;"></i> CSS</td>
+                            <td><span class="badge bg-success">Advanced</span></td>
+                            <td>2 Years</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fab fa-js me-1" style="color:#f7df1e;"></i> JavaScript</td>
+                            <td><span class="badge bg-info text-dark">Intermediate</span></td>
+                            <td>1.5 Years</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Iframe -->
+        <section id="iframe">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h3 class="mb-0">Iframe Example</h3>
+                <span class="badge bg-secondary ms-2">HTML</span>
+            </div>
+            <p>iFrames embed external content directly into the page.</p>
+        </section>
+
+        <!-- YouTube Embed -->
+        <section id="youtube">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h3 class="mb-0">YouTube Embed</h3>
+                <span class="badge bg-danger ms-2"><i class="fab fa-youtube me-1"></i>YouTube</span>
+            </div>
+            <!-- Bootstrap ratio utility for responsive iframe -->
+            <div class="ratio ratio-16x9">
+                <iframe
+                    src="https://www.youtube.com/embed/xCrDcZDzR-k"
+                    title="University of Sunderland Campus Tour"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                ></iframe>
+            </div>
+        </section>
+
+        <!-- Additional Tags -->
+        <section id="additional">
+            <div class="d-flex align-items-center gap-2 mb-3">
+                <h2 class="mb-0">Additional HTML Tags</h2>
+                <span class="badge bg-primary ms-2">HTML</span>
+            </div>
+            <p>Some useful tags:</p>
+            <div class="row g-3">
+                <div class="col-sm-6">
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><strong><i class="fas fa-list me-1" style="color:var(--accent);"></i>Lists:</strong> <code>&lt;ul&gt;</code> unordered and <code>&lt;ol&gt;</code> ordered</li>
+                        <li class="mb-2"><strong><i class="fas fa-newspaper me-1" style="color:var(--accent);"></i>Article:</strong> <code>&lt;article&gt;</code> for independent content</li>
+                        <li class="mb-2"><strong><i class="fas fa-sticky-note me-1" style="color:var(--accent);"></i>Aside:</strong> <code>&lt;aside&gt;</code> for notes</li>
+                        <li class="mb-2"><strong><i class="fas fa-bold me-1" style="color:var(--accent);"></i>Strong:</strong> highlights important text</li>
+                    </ul>
+                </div>
+                <div class="col-sm-6">
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><strong><i class="fas fa-italic me-1" style="color:var(--accent);"></i>Emphasis:</strong> marks words for stress</li>
+                        <li class="mb-2"><strong><i class="fas fa-minus me-1" style="color:var(--accent);"></i>Horizontal Rule:</strong> <code>&lt;hr&gt;</code> separates content</li>
+                        <li class="mb-2"><strong><i class="fas fa-code me-1" style="color:var(--accent);"></i>Span:</strong> <code>&lt;span&gt;</code> for inline grouping</li>
+                        <li class="mb-2"><strong><i class="fas fa-square me-1" style="color:var(--accent);"></i>Div:</strong> <code>&lt;div&gt;</code> as a block container</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-center my-4">
+            <button onclick="location.href = '/'" class="btn">
+                <i class="fas fa-arrow-up me-1"></i> Back to Top
+            </button>
+        </div>
+
+    </div><!-- /container -->
+
+    <hr />
+    <footer>
+        <p>
+            End of Portfolio Example — Created by Binit Bahadur Malla — Student of
+            ISMT College, Nepal-Butwal | Affiliated with the University of Sunderland
+        </p>
+    </footer>
+    <hr />
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,463 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=Fira+Code:wght@400;500&display=swap');
+
+:root {
+  --bg:          #0f1117;
+  --surface:     #1a1d27;
+  --surface-2:   #22263a;
+  --border:      #2e3250;
+  --accent:      #5b8dee;
+  --accent-warm: #f39c12;
+  --text:        #e8eaf0;
+  --text-muted:  #7c82a0;
+  --code-bg:     #12151f;
+  --radius:      10px;
+  --transition:  0.25s ease;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body:    'Inter', sans-serif;
+  --font-mono:    'Fira Code', monospace;
+}
+
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.75;
+  min-height: 100vh;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: linear-gradient(135deg, #12172b 0%, #1a2040 60%, #0f1117 100%);
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+  padding: 3.5rem 1.5rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 0%, rgba(91,141,238,0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 0.6rem;
+  position: relative;
+}
+
+header h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.4rem;
+  position: relative;
+}
+
+header h4 {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  position: relative;
+}
+
+/* ---------- Navigation ---------- */
+nav {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 0 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  list-style: none;
+  justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+nav ul li a {
+  display: block;
+  padding: 1rem 1.1rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color var(--transition), background var(--transition);
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+nav ul li a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  background: rgba(91, 141, 238, 0.06);
+}
+
+/* ---------- Layout ---------- */
+section {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem 2.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  position: relative;
+}
+
+section + section {
+  margin-top: 2rem;
+}
+
+/* Section accent line */
+section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--accent) 0%, transparent 100%);
+  border-radius: var(--radius) 0 0 var(--radius);
+}
+
+/* ---------- Headings ---------- */
+h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+p {
+  color: var(--text);
+  margin-bottom: 0.85rem;
+  font-size: 0.975rem;
+}
+
+/* ---------- Code tags ---------- */
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--code-bg);
+  color: var(--accent-warm);
+  padding: 0.15em 0.45em;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+/* ---------- Images ---------- */
+section img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin: 1rem 0;
+  background: var(--surface-2);
+}
+
+/* ---------- Table ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+caption {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+  text-align: left;
+  font-size: 1rem;
+}
+
+thead {
+  background: var(--surface-2);
+}
+
+thead th {
+  padding: 0.85rem 1.2rem;
+  text-align: left;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+}
+
+tbody tr {
+  border-bottom: 1px solid var(--border);
+  transition: background var(--transition);
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: var(--surface-2);
+}
+
+tbody td {
+  padding: 0.85rem 1.2rem;
+  color: var(--text);
+}
+
+/* ---------- Buttons ---------- */
+.btn, button {
+  display: inline-block;
+  padding: 0.6rem 1.5rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.btn:hover, button:hover {
+  background: #4a7bdd;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(91, 141, 238, 0.35);
+}
+
+.btn:active, button:active {
+  transform: translateY(0);
+}
+
+/* ---------- Audio & Video ---------- */
+audio {
+  width: 100%;
+  margin-top: 0.75rem;
+  border-radius: 6px;
+  accent-color: var(--accent);
+}
+
+video {
+  display: block;
+  max-width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-top: 0.75rem;
+}
+
+/* ---------- iFrame ---------- */
+iframe {
+  display: block;
+  max-width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-top: 0.75rem;
+}
+
+/* ---------- Lists ---------- */
+ul {
+  padding-left: 1.25rem;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* ---------- Article ---------- */
+article {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  margin-top: 1rem;
+}
+
+/* ---------- Horizontal Rule ---------- */
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem auto;
+  max-width: 900px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+/* ---------- Live Clock ---------- */
+#live-clock {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--accent-warm);
+  font-weight: 500;
+  margin-top: 0.75rem;
+  position: relative;
+}
+
+/* ---------- JS Message ---------- */
+#js-message {
+  font-weight: 600;
+  color: var(--accent-warm);
+  min-height: 1.8rem;
+  font-size: 0.95rem;
+}
+
+/* ---------- Theme toggle placeholder ---------- */
+#theme-toggle-container button {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+}
+
+#theme-toggle-container button:hover {
+  background: var(--border);
+  box-shadow: none;
+  transform: none;
+}
+
+/* ---------- Misc helpers ---------- */
+strong { color: #fff; font-weight: 600; }
+em { color: var(--accent); font-style: italic; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 700px) {
+  section {
+    margin: 1.5rem 1rem;
+    padding: 1.5rem 1.25rem;
+  }
+
+  nav ul li a {
+    padding: 0.75rem 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  header {
+    padding: 2.5rem 1rem 2rem;
+  }
+
+  iframe {
+    width: 100% !important;
+    height: 220px !important;
+  }
+
+  video {
+    width: 100% !important;
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  html { scroll-behavior: auto; }
+}
+/* ── Bootstrap 5 compatibility overrides ──────────────────── */
+
+/* Force Bootstrap table to inherit our theme colours */
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--text);
+  --bs-table-hover-bg: var(--surface-2);
+  --bs-table-hover-color: var(--text);
+  --bs-table-border-color: var(--border);
+  color: var(--text);
+}
+
+.table thead th {
+  /* keep our existing thead style; override BS defaults */
+  background: var(--surface-2) !important;
+  color: var(--text-muted) !important;
+}
+
+/* Bootstrap cards — inherit theme surface */
+.card {
+  background: var(--surface-2) !important;
+  border-color: var(--border) !important;
+  color: var(--text);
+  border-radius: var(--radius) !important;
+}
+
+.card-title {
+  color: var(--accent);
+}
+
+/* Bootstrap badge sizing reset */
+.badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* Bootstrap alert — keep transparent so our custom style shows */
+.alert {
+  border-radius: var(--radius);
+}
+
+/* ratio helper — ensure rounded corners on responsive iframes */
+.ratio iframe {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+/* Light theme: Bootstrap table fix */
+[data-theme="light"] .table {
+  --bs-table-color: var(--text);
+  --bs-table-hover-bg: var(--surface-2);
+}
